@@ -1,0 +1,68 @@
+{
+  "expo": {
+    "name": "Souhait",
+    "slug": "anniversary-planner-ai",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/logo.png",
+    "scheme": "souhait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "bundleIdentifier": "com.souhait.ai",
+      "icon": "./assets/images/logo.png"
+    },
+    "android": {
+      "package": "com.souhait.ai",
+      "adaptiveIcon": {
+        "backgroundColor": "#FFF4F2",
+        "foregroundImage": "./assets/images/android-icon-foreground.png",
+        "monochromeImage": "./assets/images/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "android.permission.RECORD_AUDIO"
+      ]
+    },
+    "web": {
+      "output": "static",
+      "favicon": "./assets/images/logo.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#FFF4F2",
+          "image": "./assets/images/splash-icon.png",
+          "imageWidth": 300,
+          "resizeMode": "contain"
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Autorisez Souhait à accéder à vos photos pour personnaliser vos cartes."
+        }
+      ],
+      "expo-sharing",
+      "@react-native-community/datetimepicker",
+      "expo-image",
+      "expo-web-browser"
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    },
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "3e45ef5d-60b9-4b3d-8c1e-ba20ccec0c7b"
+      }
+    },
+    "owner": "annemarie06"
+  }
+}
